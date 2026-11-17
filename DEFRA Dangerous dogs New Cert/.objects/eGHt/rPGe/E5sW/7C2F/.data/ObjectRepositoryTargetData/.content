@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="9lwG9zVto0qhpHPRnf5W6Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="aphw-ddi-portal-prd.azure.defra.cloud" CVScreenId="3478bd6c-2bba-45e4-8f19-a217cb3248d1" DesignTimeRectangle="1045, 739, 403, 66" DesignTimeScaleFactor="1.75" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' aaname='         Accept analytics cookies       ' type='button' visibleinnertext='Accept analytics cookies' /&gt;" Guid="cfb50520-84da-42a0-9dd5-89c5c24e138d" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Dangerous Dogs Index' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="9a1e3bc0375f122b6c7ff4ea6749f156.png" xmlns="">03UqvEMCFG0KXJqQbIOqIlQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

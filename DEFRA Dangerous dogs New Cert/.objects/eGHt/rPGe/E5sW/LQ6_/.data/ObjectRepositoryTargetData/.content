@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="0RQNjxf4n0e80L4EwZQVpw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="login.microsoftonline.com/bce3d7d1-cbbd-481e-8c81-eaecfc38b551/oauth2/v2.0/authorize" CVScreenId="ee86e338-fba8-4c09-a7e4-a6dfbe5ab351" DesignTimeRectangle="1594, 1105, 609, 63" DesignTimeScaleFactor="1.75" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='i0116' tag='INPUT' /&gt;" Guid="fcd22e67-f455-43ad-89b9-c352269418fb" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Sign in to your account' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="1a62acea6eca0d311c2a295cd8942313.png" xmlns="">0UsA1WLTAmEaZ_4ULVcj1VA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

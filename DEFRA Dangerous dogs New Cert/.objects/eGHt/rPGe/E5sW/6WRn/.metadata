@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Generate certificate(1)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "6WRnRlEAAU-EDsJRilCWGw",
+  "Reference": "u70FNKxx7EOHPBwkfez66Q/6WRnRlEAAU-EDsJRilCWGw",
+  "ParentRef": "u70FNKxx7EOHPBwkfez66Q/E5sW-MQid0WOaFz0KSxGhg",
+  "Created": "2026-10-30T17:13:32.7247395Z",
+  "Updated": "2026-10-30T17:13:32.7247395Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="HGwrXUXU4ECAVDvlhS5nyQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="aphw-ddi-portal-prd.azure.defra.cloud/cdo/search/basic" CVScreenId="35370f5a-edac-4309-9102-879c9a6accc7" DesignTimeRectangle="83, 603, 1102, 52" DesignTimeScaleFactor="1.75" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='LABEL' aaname='       Search     ' visibleinnertext='Search' /&gt;" Guid="fc6228d5-73d0-4bf6-aea7-ac35f4a55bbb" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Search - Dangerous Dogs Index' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="4a1feacb13e29110ac342cef5c9706c8.png" xmlns="">0CCn7vQ1vkkiDl45FBxe-Mg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

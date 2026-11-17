@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="1qSdsMnzVEWssDGiyzfQFA" Reference="u70FNKxx7EOHPBwkfez66Q/ylXetZeW8ECBMTD1tAmqjQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="aphw-ddi-portal-prd.azure.defra.cloud/cdo/edit/send-certificate/ED100003/replacement" CVScreenId="efd27560-b45f-43e2-891c-22ef4580d8ce" DesignTimeRectangle="1045, 1224, 270, 65" DesignTimeScaleFactor="1.75" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' type='submit' visibleinnertext='Send certificate' /&gt;" Guid="ee87918b-19fe-4b2b-ba00-9a8872e1faef" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Send certificate of exemption - Dangerous Dogs Index' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="fadd1bac1580e2446dc07d6b21a0d448.png" xmlns="">068E3ST3XY0Sp3PUqKRzIuQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Send certificate",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "ylXetZeW8ECBMTD1tAmqjQ",
+  "Reference": "u70FNKxx7EOHPBwkfez66Q/ylXetZeW8ECBMTD1tAmqjQ",
+  "ParentRef": "u70FNKxx7EOHPBwkfez66Q/E5sW-MQid0WOaFz0KSxGhg",
+  "Created": "2026-10-28T10:08:12.0271987Z",
+  "Updated": "2026-10-28T10:08:12.0271987Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Search dog index(4)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "zBlMnCINHkigG321Se7AAQ",
+  "Reference": "u70FNKxx7EOHPBwkfez66Q/zBlMnCINHkigG321Se7AAQ",
+  "ParentRef": "u70FNKxx7EOHPBwkfez66Q/E5sW-MQid0WOaFz0KSxGhg",
+  "Created": "2026-10-29T19:56:20.9014311Z",
+  "Updated": "2026-10-29T19:56:20.9014311Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

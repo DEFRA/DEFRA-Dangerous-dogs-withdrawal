@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="71ox5Z5KkkCD0Nr_bz22zg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="login.microsoftonline.com/bce3d7d1-cbbd-481e-8c81-eaecfc38b551/oauth2/v2.0/authorize" CVScreenId="5710b09c-49c7-41c7-8859-97e284670f59" DesignTimeRectangle="1590, 1035, 616, 49" DesignTimeScaleFactor="1.75" ElementType="Text" FullSelectorArgument="&lt;webctrl aria-role='heading' tag='DIV' aaname='Sign in' parentid='loginHeader' visibleinnertext='Sign in' /&gt;" Guid="c602e56c-a261-40b5-9818-e0868f0dbbd4" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Sign in to your account' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="8465105c612340c4aa0c71af9bf9e750.png" xmlns="">0C3MqFGpaI06_yyZgf-sQ4Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

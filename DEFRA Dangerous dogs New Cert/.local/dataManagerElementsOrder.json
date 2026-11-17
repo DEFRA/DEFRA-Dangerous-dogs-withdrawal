@@ -1,0 +1,271 @@
+{
+  "Workflows": [
+    {
+      "Path": null,
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "g_arrCaseID&",
+        "g_Config&",
+        "g_swProcessingTimer&",
+        "g_intExitPoint&",
+        "g_BearerToken&",
+        "g_TransactionItem&"
+      ],
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "g_arrCaseID&60d6170d-070d-47e5-865b-a8694af3bbc4",
+        "g_Config&60d6170d-070d-47e5-865b-a8694af3bbc4",
+        "g_swProcessingTimer&60d6170d-070d-47e5-865b-a8694af3bbc4",
+        "g_intExitPoint&60d6170d-070d-47e5-865b-a8694af3bbc4",
+        "g_BearerToken&60d6170d-070d-47e5-865b-a8694af3bbc4",
+        "g_TransactionItem&60d6170d-070d-47e5-865b-a8694af3bbc4",
+        "SystemException&StateMachine_1",
+        "BusinessException&StateMachine_1",
+        "TransactionNumber&StateMachine_1",
+        "RetryNumber&StateMachine_1",
+        "ConsecutiveSystemExceptions&StateMachine_1",
+        "boolRunProcess&StateMachine_1",
+        "Credentials&StateMachine_1",
+        "strWorkLogFilepath&StateMachine_1",
+        "boolContinue&StateMachine_1",
+        "boolLastTransaction&StateMachine_1",
+        "boolSkipEndConfirmation&StateMachine_1",
+        "strProcessType&StateMachine_1",
+        "intConSysEx&StateMachine_1",
+        "strOutcomeNotes&StateMachine_1",
+        "TransactionData&StateMachine_1",
+        "strSpreadSheetLocation&StateMachine_1",
+        "strErrorSpreadsheetLocation&StateMachine_1",
+        "strClientId&Sequence_4",
+        "secClientSecret&Sequence_4",
+        "secStrBearerToken&Sequence_4",
+        "strSiteID&Sequence_4",
+        "strListID&Sequence_4",
+        "strUserFolder&Sequence_38",
+        "listConfigFilepaths&Sequence_40",
+        "arrFilePath&Sequence_40",
+        "strFullFilepath&Sequence_41",
+        "boolFolderExists&Sequence_42",
+        "boolShouldStop&Sequence_25",
+        "secAuthToken&Sequence_87",
+        "boolShouldStop&Sequence_87",
+        "dateCaseStartTime&State_3",
+        "strCaseIDText&Sequence_28",
+        "strClientId&Sequence_93",
+        "secClientSecret&Sequence_93",
+        "secStrBearerToken&Sequence_93",
+        "strSiteID&Sequence_93",
+        "strListID&Sequence_93",
+        "g_arrCaseID&cd3b4ffa-a68a-4a61-b32a-2894c1fd1295",
+        "g_Config&cd3b4ffa-a68a-4a61-b32a-2894c1fd1295",
+        "g_swProcessingTimer&cd3b4ffa-a68a-4a61-b32a-2894c1fd1295",
+        "g_intExitPoint&cd3b4ffa-a68a-4a61-b32a-2894c1fd1295",
+        "g_BearerToken&cd3b4ffa-a68a-4a61-b32a-2894c1fd1295",
+        "g_TransactionItem&cd3b4ffa-a68a-4a61-b32a-2894c1fd1295"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_boolUnattended"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Framework/GetTransactionData.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "g_arrCaseID&33a62b7e-dc70-4267-9b7f-2e4a4a1c6f85",
+        "g_Config&33a62b7e-dc70-4267-9b7f-2e4a4a1c6f85",
+        "g_swProcessingTimer&33a62b7e-dc70-4267-9b7f-2e4a4a1c6f85",
+        "g_intExitPoint&33a62b7e-dc70-4267-9b7f-2e4a4a1c6f85",
+        "g_BearerToken&33a62b7e-dc70-4267-9b7f-2e4a4a1c6f85",
+        "g_TransactionItem&33a62b7e-dc70-4267-9b7f-2e4a4a1c6f85",
+        "dtToProcess&Sequence_1"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "io_TransactionData",
+        "in_TransactionNumber",
+        "out_boolLastTransaction",
+        "in_strProcessType",
+        "in_boolContinue"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Framework/InitAllApplications.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "g_arrCaseID&630d85fe-f4f6-43aa-87c8-648704c89eda",
+        "g_Config&630d85fe-f4f6-43aa-87c8-648704c89eda",
+        "g_swProcessingTimer&630d85fe-f4f6-43aa-87c8-648704c89eda",
+        "g_intExitPoint&630d85fe-f4f6-43aa-87c8-648704c89eda",
+        "g_BearerToken&630d85fe-f4f6-43aa-87c8-648704c89eda",
+        "g_TransactionItem&630d85fe-f4f6-43aa-87c8-648704c89eda"
+      ],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Process/Process Transaction.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "g_arrCaseID&8d60b204-bdcd-4ace-a3a5-71f94ff7b3d2",
+        "g_Config&8d60b204-bdcd-4ace-a3a5-71f94ff7b3d2",
+        "g_swProcessingTimer&8d60b204-bdcd-4ace-a3a5-71f94ff7b3d2",
+        "g_intExitPoint&8d60b204-bdcd-4ace-a3a5-71f94ff7b3d2",
+        "g_BearerToken&8d60b204-bdcd-4ace-a3a5-71f94ff7b3d2",
+        "g_TransactionItem&8d60b204-bdcd-4ace-a3a5-71f94ff7b3d2",
+        "ExtractDataTable&Sequence_26"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "OUT_strOutcomeNotes"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Test.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "g_arrCaseID&33a62b7e-dc70-4267-9b7f-2e4a4a1c6f85",
+        "g_Config&33a62b7e-dc70-4267-9b7f-2e4a4a1c6f85",
+        "g_swProcessingTimer&33a62b7e-dc70-4267-9b7f-2e4a4a1c6f85",
+        "g_intExitPoint&33a62b7e-dc70-4267-9b7f-2e4a4a1c6f85",
+        "g_BearerToken&33a62b7e-dc70-4267-9b7f-2e4a4a1c6f85",
+        "g_TransactionItem&33a62b7e-dc70-4267-9b7f-2e4a4a1c6f85",
+        "newRow&Sequence_12",
+        "dtErrors&Sequence_12"
+      ],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Framework/SetTransactionStatus.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "g_arrCaseID&8d60b204-bdcd-4ace-a3a5-71f94ff7b3d2",
+        "g_Config&8d60b204-bdcd-4ace-a3a5-71f94ff7b3d2",
+        "g_swProcessingTimer&8d60b204-bdcd-4ace-a3a5-71f94ff7b3d2",
+        "g_intExitPoint&8d60b204-bdcd-4ace-a3a5-71f94ff7b3d2",
+        "g_BearerToken&8d60b204-bdcd-4ace-a3a5-71f94ff7b3d2",
+        "g_TransactionItem&8d60b204-bdcd-4ace-a3a5-71f94ff7b3d2",
+        "strListID&Sequence_50",
+        "strSiteID&Sequence_50",
+        "secStrBearerToken&Sequence_50",
+        "secClientSecret&Sequence_50",
+        "strClientId&Sequence_50",
+        "strLogNote&Flowchart_2",
+        "QueueRetry&Sequence_17",
+        "ScreenshotPath&Sequence_17",
+        "dtErrors&Sequence_17",
+        "newRow&Sequence_17"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_strErrorSpreadsheetLocation",
+        "IN_strOutcomeNotes",
+        "in_BusinessException",
+        "in_dateCaseStartTime",
+        "in_strWorkLogFilepath",
+        "in_SystemException",
+        "io_intConSysEx",
+        "io_RetryNumber",
+        "io_TransactionNumber"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Error Handling/Response Codes.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "g_arrCaseID&e0353a83-f26c-4104-952e-2390c29c93a0",
+        "g_Config&e0353a83-f26c-4104-952e-2390c29c93a0",
+        "g_swProcessingTimer&e0353a83-f26c-4104-952e-2390c29c93a0",
+        "g_intExitPoint&e0353a83-f26c-4104-952e-2390c29c93a0",
+        "g_BearerToken&e0353a83-f26c-4104-952e-2390c29c93a0",
+        "g_TransactionItem&e0353a83-f26c-4104-952e-2390c29c93a0"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_intResponseStatus",
+        "in_strResponseContent",
+        "out_boolRetry",
+        "io_intRetryCount",
+        "in_strEndPoint"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Framework/CloseAllApplications.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "g_arrCaseID&006b611a-158b-4cb9-89f6-8e222674adb7",
+        "g_Config&006b611a-158b-4cb9-89f6-8e222674adb7",
+        "g_swProcessingTimer&006b611a-158b-4cb9-89f6-8e222674adb7",
+        "g_intExitPoint&006b611a-158b-4cb9-89f6-8e222674adb7",
+        "g_BearerToken&006b611a-158b-4cb9-89f6-8e222674adb7",
+        "g_TransactionItem&006b611a-158b-4cb9-89f6-8e222674adb7"
+      ],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Framework/InitAllSettings.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "g_arrCaseID&ca30fc1f-e8a9-42c0-88c5-5e7209296a9f",
+        "g_Config&ca30fc1f-e8a9-42c0-88c5-5e7209296a9f",
+        "g_swProcessingTimer&ca30fc1f-e8a9-42c0-88c5-5e7209296a9f",
+        "g_intExitPoint&ca30fc1f-e8a9-42c0-88c5-5e7209296a9f",
+        "g_BearerToken&ca30fc1f-e8a9-42c0-88c5-5e7209296a9f",
+        "g_TransactionItem&ca30fc1f-e8a9-42c0-88c5-5e7209296a9f",
+        "strJson&Sequence_2",
+        "intStatusCode&Sequence_2",
+        "objJson&Sequence_2",
+        "strError&Sequence_2",
+        "strUser&Sequence_2",
+        "arrJson&Sequence_5",
+        "strAsset&Flowchart_1",
+        "strUsername&Flowchart_1",
+        "secPassword&Flowchart_1",
+        "strTest&Flowchart_1"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_OrchestratorFolders",
+        "out_Credentials",
+        "in_RetrieveCredentials"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Framework/RetryCurrentTransaction.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "g_arrCaseID&33a62b7e-dc70-4267-9b7f-2e4a4a1c6f85",
+        "g_Config&33a62b7e-dc70-4267-9b7f-2e4a4a1c6f85",
+        "g_swProcessingTimer&33a62b7e-dc70-4267-9b7f-2e4a4a1c6f85",
+        "g_intExitPoint&33a62b7e-dc70-4267-9b7f-2e4a4a1c6f85",
+        "g_BearerToken&33a62b7e-dc70-4267-9b7f-2e4a4a1c6f85",
+        "g_TransactionItem&33a62b7e-dc70-4267-9b7f-2e4a4a1c6f85"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "io_RetryNumber",
+        "io_TransactionNumber",
+        "in_SystemException",
+        "in_QueueRetry"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    }
+  ]
+}

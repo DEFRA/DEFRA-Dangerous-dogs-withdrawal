@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Accept analytics cookies",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "7C2FsUxJ6Ei8kx4tywbdoA",
+  "Reference": "u70FNKxx7EOHPBwkfez66Q/7C2FsUxJ6Ei8kx4tywbdoA",
+  "ParentRef": "u70FNKxx7EOHPBwkfez66Q/E5sW-MQid0WOaFz0KSxGhg",
+  "Created": "2026-10-29T12:39:06.1200559Z",
+  "Updated": "2026-10-29T12:39:06.1200559Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
